@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Figtree:wght@400;600&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  color-scheme: light;
+  display: block;
+  min-height: 100vh;
+  background: #eef3fb;
+  color: #17213d;
+  font-family: 'Figtree', sans-serif;
+  line-height: 1.5;
+}
+
+#root {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+
+.app {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 48px 20px;
+}
+
+h1 {
+  font-family: 'Bricolage Grotesque', sans-serif;
+  font-size: 2.4rem;
+  color: #2442b8;
+}
+
+.ringkasan {
+  margin: 4px 0 20px;
+  font-weight: 600;
+}
+
+.form-row {
+  display: flex;
+  gap: 8px;
+}
+
+.form-row input {
+  flex: 1;
+  padding: 10px 14px;
+  font: inherit;
+  border: 2px solid #2442b8;
+  border-radius: 8px;
+  background: #fff;
+  color: #17213d;
+}
+
+.form-row input::placeholder {
+  color: #7a849c;
+}
+
+button {
+  padding: 10px 18px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  border: 2px solid #2442b8;
+  border-radius: 8px;
+  background: #2442b8;
+  color: #fff;
+}
+
+.error {
+  margin-top: 6px;
+  color: #b3261e;
+  font-weight: 600;
+}
+
+.filter {
+  display: flex;
+  gap: 8px;
+  margin: 20px 0 12px;
+}
+
+.filter button {
+  padding: 6px 16px;
+  background: #fff;
+  color: #2442b8;
+}
+
+.filter button.aktif {
+  background: #ffc53d;
+  border-color: #ffc53d;
+  color: #17213d;
+}
+
+.todo-list {
+  list-style: none;
+  display: grid;
+  gap: 8px;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 16px;
+  background: #fff;
+  border-radius: 10px;
+  border-left: 6px solid #2442b8;
+}
+
+.todo-item label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.todo-item input[type='checkbox'] {
+  width: 18px;
+  height: 18px;
+}
+
+.teks.selesai {
+  text-decoration: line-through;
+  color: #7a849c;
+}
+
+.hapus {
+  padding: 4px 12px;
+  background: #fff;
+  border-color: #b3261e;
+  color: #b3261e;
+}
+
+.kosong {
+  padding: 24px;
+  text-align: center;
+  color: #7a849c;
+  background: #fff;
+  border-radius: 10px;
+}
